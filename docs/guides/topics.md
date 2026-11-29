@@ -8,7 +8,7 @@ article: false
 按原文总分分组，便于查找历史测评；分组不改变原评分，也不表示当前服务状态。
 
 - [16–20 分](/topics/score-16/)（4 篇）
-- [12–15 分](/topics/score-12/)（58 篇）
+- [12–15 分](/topics/score-12/)（59 篇）
 - [8–11 分](/topics/score-8/)（60 篇）
 - [低于 8 分](/topics/score-under-8/)（24 篇）
 
